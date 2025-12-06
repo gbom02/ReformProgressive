@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대전 개혁진보 연석회의 승리 마스터플랜</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f3f4f6; /* Light Gray Background */
+            color: #1f2937;
+        }
+        
+        /* Chart Container Standards - Responsive & Constrained */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+
+        /* Custom Card Styling - Material Design Inspired */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-left: 5px solid #1e3a8a; /* Deep Blue Accent */
+            transition: transform 0.2s;
+        }
+        .glass-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .highlight-text {
+            color: #1e3a8a; /* Deep Blue */
+            font-weight: 800;
+        }
+
+        .accent-text {
+            color: #facc15; /* Vibrant Yellow */
+            font-weight: 700;
+        }
+
+        /* Flowchart styling using CSS (NO SVG) */
+        .flow-step {
+            position: relative;
+            z-index: 10;
+        }
+        /* Vertical line for the roadmap */
+        .roadmap-line {
+            position: absolute;
+            left: 1.5rem; /* Mobile alignment */
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #e5e7eb;
+            z-index: 0;
+        }
+        @media (min-width: 768px) {
+            .roadmap-line {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+    <!-- Chosen Palette: Energetic Reform -->
+    <!-- Deep Navy (#1e3a8a), Vibrant Yellow (#facc15), Mint Green (#34d399), Alert Red (#ef4444) -->
+    <!-- Application Structure Plan: A vertical scrolling narrative dashboard. 
+         1. Header: Sets the militant but constructive tone.
+         2. KPI Section: Immediate quantitative goals using Donut charts (Inform).
+         3. Analysis Section: Radar chart to contrast candidates (Compare).
+         4. Strategy Section: Roadmap visualization using CSS layout (Organize/Change).
+         5. Simulation Section: Stacked Bar to show the winning math (Relationships).
+         6. Deal Section: List based layout for demands and guarantees.
+    -->
+    <!-- Visualization & Content Choices: 
+         - KPIs -> Inform -> Donut Chart (Chart.js) -> Quick status check.
+         - Candidates -> Compare -> Radar Chart (Chart.js) -> Shows multivariate strengths.
+         - Demographics -> Relationships -> Grouped Bar (Chart.js) -> Shows generational divide.
+         - Roadmap -> Organize -> CSS Flow -> Visualizes the process without SVG.
+         - Winning Math -> Compare -> Plotly Stacked Bar -> Shows composition of votes.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+</head>
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white py-16 px-4 shadow-lg">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block bg-yellow-400 text-blue-900 font-bold px-3 py-1 rounded-full text-sm mb-4">2026 지방선거 전략보고서</div>
+            <h1 class="text-4xl md:text-6xl font-black mb-6 tracking-tight leading-tight">
+                대전 개혁진보<br/><span class="text-yellow-400">연대 승리 마스터플랜</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-blue-100 font-light mt-4 max-w-3xl mx-auto leading-relaxed">
+                반민주 세력 심판과 대전의 미래 비전 재건을 위한<br>
+                <span class="font-bold border-b-2 border-yellow-400">연석회의 주도적 전략 로드맵</span>
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- Section 1: Introduction & KPIs -->
+        <section>
+            <div class="mb-6">
+                <h2 class="text-3xl md:text-4xl font-bold highlight-text mb-3">1. 전략적 목표 (Strategic KPI)</h2>
+                <p class="text-gray-600 text-lg">
+                    이번 지방선거는 단순한 지자체장 교체가 아닙니다. 계엄령 사태를 옹호한 국민의힘 세력 전체에 대한 <strong>'반민주 심판'</strong>과, 무너진 대전의 과학/민생 경제를 되살리는 <strong>'미래 비전'</strong>의 결합입니다. 승리를 위한 3대 핵심 지표를 설정합니다.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- KPI 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-500 flex flex-col items-center">
+                    <h3 class="text-lg font-bold text-gray-700 mb-4 text-center">이장우 시정 부정평가 목표</h3>
+                    <div class="chart-container" style="height: 220px;">
+                        <canvas id="kpiChart1"></canvas>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <span class="text-3xl font-black text-red-500">60%</span>
+                        <p class="text-sm text-gray-500 mt-1">심판론 확산 임계점</p>
+                    </div>
+                </div>
+                <!-- KPI 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-500 flex flex-col items-center">
+                    <h3 class="text-lg font-bold text-gray-700 mb-4 text-center">2040세대 투표율 증진</h3>
+                    <div class="chart-container" style="height: 220px;">
+                        <canvas id="kpiChart2"></canvas>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <span class="text-3xl font-black text-blue-500">+5%p</span>
+                        <p class="text-sm text-gray-500 mt-1">개혁 의제를 통한 유입</p>
+                    </div>
+                </div>
+                <!-- KPI 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500 flex flex-col items-center">
+                    <h3 class="text-lg font-bold text-gray-700 mb-4 text-center">진보 진영 조직 결집도</h3>
+                    <div class="chart-container" style="height: 220px;">
+                        <canvas id="kpiChart3"></canvas>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <span class="text-3xl font-black text-green-500">95%</span>
+                        <p class="text-sm text-gray-500 mt-1">경선 후유증 극복 목표</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Candidate Analysis -->
+        <section>
+            <div class="glass-card p-8">
+                <div class="mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold highlight-text mb-3">2. 민주당 경선 구도 분석</h2>
+                    <p class="text-gray-600 text-lg">
+                        민주당 경선은 <strong>'조직과 안정'의 허태정</strong> 후보와 <strong>'혁신과 세대교체'의 장철민</strong> 후보 간의 대결입니다. 본선 승리를 위해서는 어느 한쪽의 승리를 넘어, 두 후보의 강점이 화학적으로 결합해야 합니다.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="chart-container bg-white rounded-xl shadow-sm p-4">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                    <div class="space-y-6">
+                        <!-- Heo Card -->
+                        <div class="p-6 bg-blue-50 rounded-xl border-l-8 border-blue-800 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-xl font-bold text-blue-900">허태정 (前 시장)</h3>
+                                <span class="bg-blue-200 text-blue-800 text-xs px-2 py-1 rounded-full font-bold">안정/조직</span>
+                            </div>
+                            <p class="text-sm text-blue-800 mb-3 font-medium">"검증된 행정 경험과 탄탄한 원도심 조직력"</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li>✅ <strong>핵심 기반:</strong> 5070세대, 충대 동지 라인, 구청장 연대</li>
+                                <li>✅ <strong>강점:</strong> 행정 리스크 최소화, 안정적 시정 운영</li>
+                                <li>⚠️ <strong>약점:</strong> 직전 선거 패배 책임론, 확장성 한계</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Jang Card -->
+                        <div class="p-6 bg-yellow-50 rounded-xl border-l-8 border-yellow-500 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-xl font-bold text-yellow-900">장철민 (국회의원)</h3>
+                                <span class="bg-yellow-200 text-yellow-800 text-xs px-2 py-1 rounded-full font-bold">혁신/확장</span>
+                            </div>
+                            <p class="text-sm text-yellow-800 mb-3 font-medium">"세대교체 명분과 전략적 본선 확장성"</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li>✅ <strong>핵심 기반:</strong> 2040세대, 유성구/서구(전략 투표층)</li>
+                                <li>✅ <strong>강점:</strong> 정권 심판론 선명성, 미래 비전(과학)</li>
+                                <li>⚠️ <strong>약점:</strong> 광역 행정 경험 부족에 대한 우려</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Strategic Roadmap -->
+        <section>
+            <div class="mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold highlight-text mb-3">3. 단계별 승리 로드맵</h2>
+                <p class="text-gray-600 text-lg">
+                    경선부터 본선까지, 민주당과 연석회의가 유기적으로 결합하여 승리를 쟁취하는 5단계 실행 계획입니다. 각 단계는 이전 단계의 성공을 전제로 합니다.
+                </p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto py-4">
+                <!-- Vertical Line -->
+                <div class="roadmap-line"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 mb-12 flex flex-col md:flex-row items-center w-full group">
+                    <div class="order-1 bg-white text-blue-800 border-4 border-blue-800 rounded-full w-12 h-12 flex items-center justify-center font-bold shadow-lg text-xl">1</div>
+                    <div class="order-2 md:w-1/2 md:pr-12 md:text-right ml-16 md:ml-0 mt-[-3rem] md:mt-0">
+                        <div class="bg-white p-5 rounded-lg shadow-md border-r-4 border-blue-800 transform transition hover:scale-105">
+                            <h3 class="font-bold text-lg text-blue-900">경선 시너지 구축</h3>
+                            <p class="text-sm text-gray-600 mt-2">네거티브 최소화 협약 체결. 패배 후보의 선대위 합류를 보장하여 '통합 리더십' 선언 준비.</p>
+                        </div>
+                    </div>
+                    <div class="order-3 md:w-1/2 hidden md:block"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 mb-12 flex flex-col md:flex-row items-center w-full group">
+                    <div class="order-1 md:order-2 bg-white text-yellow-600 border-4 border-yellow-500 rounded-full w-12 h-12 flex items-center justify-center font-bold shadow-lg text-xl">2</div>
+                    <div class="order-2 md:order-1 md:w-1/2 hidden md:block"></div>
+                    <div class="order-3 md:w-1/2 md:pl-12 ml-16 md:ml-0 mt-[-3rem] md:mt-0">
+                        <div class="bg-white p-5 rounded-lg shadow-md border-l-4 border-yellow-500 transform transition hover:scale-105">
+                            <h3 class="font-bold text-lg text-yellow-800">연석회의 아젠다 선점</h3>
+                            <p class="text-sm text-gray-600 mt-2"><strong>3대 개혁 의제</strong>(중대선거구제 등) 및 <strong>4대 정책 비전</strong>(통합돌봄 등) 선포로 정책 주도권 확보.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 mb-12 flex flex-col md:flex-row items-center w-full group">
+                    <div class="order-1 bg-white text-blue-800 border-4 border-blue-800 rounded-full w-12 h-12 flex items-center justify-center font-bold shadow-lg text-xl">3</div>
+                    <div class="order-2 md:w-1/2 md:pr-12 md:text-right ml-16 md:ml-0 mt-[-3rem] md:mt-0">
+                        <div class="bg-white p-5 rounded-lg shadow-md border-r-4 border-blue-800 transform transition hover:scale-105">
+                            <h3 class="font-bold text-lg text-blue-900">단일화 및 실질 보상</h3>
+                            <p class="text-sm text-gray-600 mt-2">기초단체장 지역구 전략적 양보. 광역/기초 투표력 테스트를 통한 객관적 단일화.</p>
+                        </div>
+                    </div>
+                    <div class="order-3 md:w-1/2 hidden md:block"></div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-10 mb-12 flex flex-col md:flex-row items-center w-full group">
+                    <div class="order-1 md:order-2 bg-white text-green-600 border-4 border-green-500 rounded-full w-12 h-12 flex items-center justify-center font-bold shadow-lg text-xl">4</div>
+                    <div class="order-2 md:order-1 md:w-1/2 hidden md:block"></div>
+                    <div class="order-3 md:w-1/2 md:pl-12 ml-16 md:ml-0 mt-[-3rem] md:mt-0">
+                        <div class="bg-white p-5 rounded-lg shadow-md border-l-4 border-green-500 transform transition hover:scale-105">
+                            <h3 class="font-bold text-lg text-green-800">이행 구속력 확보</h3>
+                            <p class="text-sm text-gray-600 mt-2"><strong>공동 이행 협약서(JIA)</strong> 공개 서명 및 시민 감시단 발족. 약속 파기 시 페널티 명문화.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative z-10 mb-6 flex flex-col md:flex-row items-center w-full group">
+                    <div class="order-1 bg-red-600 text-white border-4 border-red-200 rounded-full w-12 h-12 flex items-center justify-center font-bold shadow-lg text-xl">5</div>
+                    <div class="order-2 md:w-1/2 md:pr-12 md:text-right ml-16 md:ml-0 mt-[-3rem] md:mt-0">
+                        <div class="bg-red-50 p-5 rounded-lg shadow-md border-r-4 border-red-600 transform transition hover:scale-105">
+                            <h3 class="font-bold text-lg text-red-800">통합 본선 승리</h3>
+                            <p class="text-sm text-red-900 mt-2">민주당(조직) + 조국혁신당(심판론) + 진보당/사민당(현장)의 총력전으로 보수 결집 압도.</p>
+                        </div>
+                    </div>
+                    <div class="order-3 md:w-1/2 hidden md:block"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Target Analysis -->
+        <section>
+            <div class="glass-card p-8">
+                <div class="mb-6">
+                    <h2 class="text-3xl md:text-4xl font-bold highlight-text mb-3">4. 연령별/지역별 지지 성향 (Targeting)</h2>
+                    <p class="text-gray-600 text-lg">
+                        대전시 승리의 열쇠는 <strong>2040세대의 전략적 선택</strong>과 <strong>원도심의 조직력 결합</strong>에 있습니다. 세대별 요구사항을 정확히 타격해야 합니다.
+                    </p>
+                </div>
+                
+                <div class="chart-container mb-6">
+                    <canvas id="ageGroupChart"></canvas>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-yellow-50 p-5 rounded-lg border-t-4 border-yellow-400">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-2">🧪</span>
+                            <strong class="text-yellow-900 text-lg">유성구 / 서구 (20~40대)</strong>
+                        </div>
+                        <p class="text-sm text-gray-700">가장 인구가 많고 전략적임. <strong>"세대교체"</strong>와 <strong>"과학기술 비전"</strong>에 반응. 장철민 후보 우세 지역.</p>
+                    </div>
+                    <div class="bg-blue-50 p-5 rounded-lg border-t-4 border-blue-800">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-2">🏗️</span>
+                            <strong class="text-blue-900 text-lg">중구 / 대덕구 / 동구 (50대 이상)</strong>
+                        </div>
+                        <p class="text-sm text-gray-700">지역 조직과 행정 안정성 중시. <strong>"경험"</strong>과 <strong>"원도심 재생"</strong>에 반응. 허태정 후보 조직력 우세.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: The Winning Formula (Plotly) -->
+        <section>
+            <div class="glass-card p-8">
+                <div class="mb-6">
+                    <h2 class="text-3xl md:text-4xl font-bold highlight-text mb-3">5. 승리 방정식 (The Winning Formula)</h2>
+                    <p class="text-gray-600 text-lg">
+                        민주당의 고정 지지층만으로는 부족합니다. <strong>연석회의와 연대</strong>가 가져올 '플러스 알파' 효과가 보수 결집을 압도하는 유일한 시나리오입니다.
+                    </p>
+                </div>
+                <div class="chart-container" id="winningChartContainer">
+                    <!-- Plotly chart will render here -->
+                </div>
+                <p class="text-xs text-center text-gray-500 mt-4">*예상 득표율 시뮬레이션: 개혁진보 연합 시 50% 과반 돌파 유력</p>
+            </div>
+        </section>
+
+        <!-- Section 6: Demands & Guarantees -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden border border-gray-200">
+                <div class="bg-gray-100 p-6 border-b border-gray-200">
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">6. 연대의 조건: 실질적 보상과 이행 보장</h2>
+                    <p class="text-gray-600 mt-2">말뿐인 약속은 없습니다. 구체적인 보상과 강제력 있는 이행 장치가 필수입니다.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <!-- Column 1: Demands -->
+                    <div class="p-8 border-r border-gray-200">
+                        <h3 class="text-xl font-bold text-red-600 mb-6 flex items-center">
+                            <span class="bg-red-100 p-2 rounded-full mr-3 text-sm">⚡</span> 핵심 요구 사항
+                        </h3>
+                        <ul class="space-y-6">
+                            <li class="flex">
+                                <div class="flex-shrink-0 mt-1">
+                                    <span class="flex items-center justify-center h-6 w-6 rounded-full bg-red-100 text-red-600 font-bold text-xs">1</span>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-base font-bold text-gray-900">지역구 전략적 양보</h4>
+                                    <p class="text-sm text-gray-600 mt-1">기초의원 전략 지역 2곳 이상 민주당 후보 철수 및 연석회의 후보 단일화.</p>
+                                </div>
+                            </li>
+                            <li class="flex">
+                                <div class="flex-shrink-0 mt-1">
+                                    <span class="flex items-center justify-center h-6 w-6 rounded-full bg-red-100 text-red-600 font-bold text-xs">2</span>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-base font-bold text-gray-900">개혁 정책 최우선 반영</h4>
+                                    <p class="text-sm text-gray-600 mt-1">3대 정치 개혁 의제 및 통합돌봄 정책을 시정 핵심 과제로 채택.</p>
+                                </div>
+                            </li>
+                            <li class="flex">
+                                <div class="flex-shrink-0 mt-1">
+                                    <span class="flex items-center justify-center h-6 w-6 rounded-full bg-red-100 text-red-600 font-bold text-xs">3</span>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-base font-bold text-gray-900">시정 공동 참여 보장</h4>
+                                    <p class="text-sm text-gray-600 mt-1">'개혁정책 추진위원회' 등 거버넌스 기구 구성 및 공동 심의 권한 부여.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Guarantees -->
+                    <div class="p-8 bg-green-50">
+                        <h3 class="text-xl font-bold text-green-700 mb-6 flex items-center">
+                            <span class="bg-green-200 p-2 rounded-full mr-3 text-sm">🔒</span> 이행 안전 장치
+                        </h3>
+                        <div class="bg-white p-5 rounded-lg shadow-sm border border-green-200">
+                            <div class="text-xs font-bold text-green-600 uppercase tracking-wide mb-2">Joint Implementation Agreement</div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-3">공동 이행 협약서 (JIA)</h4>
+                            <ul class="text-sm text-gray-600 space-y-3">
+                                <li class="flex items-center">
+                                    <span class="mr-2 text-green-500">✔</span> 시민사회 앞 공개 서명으로 정치적 구속력 확보
+                                </li>
+                                <li class="flex items-center">
+                                    <span class="mr-2 text-green-500">✔</span> 시민사회 중심의 공동 감시단 운영 명문화
+                                </li>
+                                <li class="flex items-center">
+                                    <span class="mr-2 text-green-500">✔</span> 약속 불이행 시 연대 파기 및 시민 고발 조항 삽입
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-12 text-center text-sm">
+        <p class="font-bold text-white mb-2">대전 개혁진보 3당 정치개혁 연석회의</p>
+        <p>Strategic Planning Committee &copy; 2025</p>
+        <p class="mt-4 text-xs text-gray-600 max-w-xl mx-auto">본 자료는 2026 지방선거 승리를 위한 내부 전략 보고서이며, 외부 유출을 금합니다.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Utility: Label Wrapping
+        function wrapLabel(str, maxChars) {
+            if (str.length <= maxChars) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + " " + words[i]).length <= maxChars) {
+                    currentLine += " " + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // --- Chart 1, 2, 3: KPIs (Doughnut) ---
+        const kpiOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '75%',
+            plugins: {
+                legend: { display: false },
+                tooltip: { 
+                    enabled: true,
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            return tooltipItems[0].label;
+                        }
+                    }
+                }
+            }
+        };
+
+        const createKpiChart = (id, data, color) => {
+            new Chart(document.getElementById(id), {
+                type: 'doughnut',
+                data: {
+                    labels: ['달성 목표', '잔여 과제'],
+                    datasets: [{
+                        data: [data, 100 - data],
+                        backgroundColor: [color, '#e5e7eb'],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    ...kpiOptions,
+                    animation: {
+                        animateScale: true,
+                        animateRotate: true
+                    }
+                }
+            });
+        };
+
+        createKpiChart('kpiChart1', 60, '#ef4444'); // Red for Negative Rating
+        createKpiChart('kpiChart2', 55, '#3b82f6'); // Blue for Youth Turnout
+        createKpiChart('kpiChart3', 95, '#10b981'); // Green for Unity
+
+        // --- Chart 2: Candidate Radar ---
+        const radarLabels = ['행정 경험/안정성', '본선 확장성', '조직 동원력', '혁신/미래비전', '세대교체 명분'];
+        const wrappedRadarLabels = radarLabels.map(l => Array.isArray(wrapLabel(l, 8)) ? wrapLabel(l, 8) : l);
+
+        new Chart(document.getElementById('radarChart'), {
+            type: 'radar',
+            data: {
+                labels: wrappedRadarLabels,
+                datasets: [{
+                    label: '허태정 (안정)',
+                    data: [95, 60, 95, 50, 40],
+                    fill: true,
+                    backgroundColor: 'rgba(30, 58, 138, 0.2)', // Deep Blue
+                    borderColor: '#1e3a8a',
+                    pointBackgroundColor: '#1e3a8a',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#1e3a8a'
+                }, {
+                    label: '장철민 (혁신)',
+                    data: [50, 95, 60, 95, 95],
+                    fill: true,
+                    backgroundColor: 'rgba(250, 204, 21, 0.2)', // Yellow
+                    borderColor: '#facc15',
+                    pointBackgroundColor: '#facc15',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#facc15'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                elements: { line: { borderWidth: 3 } },
+                scales: {
+                    r: {
+                        angleLines: { display: true },
+                        suggestedMin: 0,
+                        suggestedMax: 100,
+                        ticks: { display: false, stepSize: 20 },
+                        grid: { color: '#e5e7eb' },
+                        pointLabels: {
+                            font: { size: 12, weight: 'bold' },
+                            color: '#4b5563'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'top', labels: { usePointStyle: true } },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // --- Chart 3: Age Group Analysis (Grouped Bar) ---
+        const ageLabels = ['20대', '30대', '40대', '50대', '60대 이상'];
+        new Chart(document.getElementById('ageGroupChart'), {
+            type: 'bar',
+            data: {
+                labels: ageLabels,
+                datasets: [{
+                    label: '장철민 지지 성향 (혁신)',
+                    data: [85, 80, 75, 60, 30],
+                    backgroundColor: '#facc15',
+                    borderRadius: 4
+                }, {
+                    label: '허태정 지지 성향 (조직)',
+                    data: [15, 20, 25, 40, 70],
+                    backgroundColor: '#1e3a8a',
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { 
+                        beginAtZero: true, 
+                        max: 100, 
+                        title: {display: true, text: '지지 강도 (%)'},
+                        grid: { borderDash: [2, 2] }
+                    },
+                    x: { grid: { display: false } }
+                },
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                return tooltipItems[0].label + " 유권자 성향";
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // --- Chart 4: Winning Formula (Plotly Stacked Bar) ---
+        var trace1 = {
+            x: ['보수 진영', '민주당 단독', '개혁진보 연합'],
+            y: [45, 42, 42], // Base votes
+            name: '기본 지지층',
+            type: 'bar',
+            marker: {color: ['#9ca3af', '#1e3a8a', '#1e3a8a']}, // Gray for conservatives, Blue for DPK
+            text: ['45%', '42%', '42%'],
+            textposition: 'auto',
+            hoverinfo: 'none'
+        };
+
+        var trace2 = {
+            x: ['보수 진영', '민주당 단독', '개혁진보 연합'],
+            y: [0, 0, 12], // Alliance boost
+            name: '연대 효과 (혁신+심판)',
+            type: 'bar',
+            marker: {color: ['rgba(0,0,0,0)', 'rgba(0,0,0,0)', '#facc15']}, // Yellow boost
+            text: ['', '', '+12%'],
+            textposition: 'auto',
+            hoverinfo: 'none'
+        };
+
+        var dataPlotly = [trace1, trace2];
+
+        var layoutPlotly = {
+            barmode: 'stack',
+            showlegend: true,
+            legend: {orientation: "h", y: -0.2},
+            margin: {l: 40, r: 20, t: 30, b: 40},
+            height: 350,
+            paper_bgcolor: 'rgba(0,0,0,0)',
+            plot_bgcolor: 'rgba(0,0,0,0)',
+            font: { family: 'Noto Sans KR' },
+            shapes: [
+                {
+                    type: 'line',
+                    x0: -0.5,
+                    y0: 50,
+                    x1: 2.5,
+                    y1: 50,
+                    line: {
+                        color: '#ef4444',
+                        width: 2,
+                        dash: 'dash'
+                    }
+                }
+            ],
+            annotations: [{
+                x: 2.3,
+                y: 52,
+                xref: 'x',
+                yref: 'y',
+                text: '승리선 (50%)',
+                showarrow: false,
+                font: {color: '#ef4444', weight: 'bold'}
+            }]
+        };
+
+        Plotly.newPlot('winningChartContainer', dataPlotly, layoutPlotly, {displayModeBar: false, responsive: true});
+
+    </script>
+</body>
+</html>
